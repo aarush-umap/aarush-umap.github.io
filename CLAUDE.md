@@ -14,6 +14,7 @@ Personal academic homepage for Aarush Umap, served by GitHub Pages at https://aa
 ## Layout conventions
 - Fixed left sidebar (`aside.sidebar`): photo, name, subtitle, links. The right column (`main.content`) scrolls with the window.
 - **Font: Menlo only** (`Menlo, monospace`), headings included. Headings differ only in size. The user asked to keep this "for now".
+- Sidebar, gap and content are centered as one block in the viewport via `--left` in `:root`, never closer than 40px to the left edge. Sidebar text has no indent, so it lines up with the photo's left edge.
 - Section header: `<h2>` with a gray bottom border.
 - Mobile breakpoint is `768px`. Below it the sidebar becomes static and stacks above the content.
 
