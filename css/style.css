@@ -65,8 +65,8 @@ a:hover { text-decoration: underline; }
 
 .links li { margin-bottom: 18px; }
 
-.sidebar .links a { display: flex; align-items: center; gap: 10px; }
-.icon { flex: 0 0 16px; width: 16px; height: 16px; }
+.sidebar .links a { display: flex; align-items: center; gap: 8px; }
+.icon { flex: 0 0 auto; width: 0.75em; height: 0.75em; }
 
 /* Clickable in-content links */
 #about a, .work .links a { color: var(--link); }
