@@ -17,4 +17,4 @@ For a new work, add `pub-<slug>.png` and point the new `<article class="work">` 
 |---|---|
 | `logo-doordash.svg` | Experience: DoorDash |
 | `logo-microsoft.svg` | Experience: Microsoft |
-| `logo-elephas.svg` | Experience: Elephas (black placeholder; overwrite with the real logo, or change the `src` in `index.html` if it is not an SVG) |
+| `logo-elephas.svg` | Experience: Elephas |
