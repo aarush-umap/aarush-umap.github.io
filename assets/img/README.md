@@ -10,3 +10,11 @@ Each file here is a black placeholder. To use a real image, overwrite the file a
 | `pub-object-detection.png` | Selected Works: Benchmarking Object Detection under Distortions |
 
 For a new work, add `pub-<slug>.png` and point the new `<article class="work">` in `index.html` at it.
+
+## Company logos (Experience)
+
+| File | Where it appears |
+|---|---|
+| `logo-doordash.svg` | Experience: DoorDash |
+| `logo-microsoft.svg` | Experience: Microsoft |
+| `logo-elephas.svg` | Experience: Elephas (black placeholder; overwrite with the real logo, or change the `src` in `index.html` if it is not an SVG) |

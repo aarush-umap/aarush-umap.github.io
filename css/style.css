@@ -74,7 +74,7 @@ a:hover { text-decoration: underline; }
 section { margin-bottom: 40px; }
 
 h2 {
-  font-size: 2.2rem;
+  font-size: 1rem;
   font-weight: normal;
   margin: 0 0 20px;
   padding: 0 0 8px 24px;
@@ -122,12 +122,15 @@ h2 {
 }
 
 .work-title { font-size: 1.35rem; margin-bottom: 2px; }
-.authors, .venue { font-size: 1rem; }
+.authors, .venue, .links { font-size: 1rem; }
 
 /* ---- Experience / Teaching ---- */
 .entry { margin: 0 12px 20px; }
 .entry-date { float: right; }
 .entry-desc { margin-top: 4px; }
+.entry:has(.entry-logo) { display: flex; align-items: center; gap: 16px; }
+.entry-logo { flex: 0 0 32px; width: 32px; height: 32px; object-fit: contain; }
+.entry-body { flex: 1; }
 
 /* ---- Mobile ---- */
 @media (max-width: 768px) {
@@ -145,7 +148,7 @@ h2 {
   .links li { margin: 0; }
 
   .content { margin-left: 0; padding: 32px 16px 60px; }
-  h2 { font-size: 1.6rem; padding-left: 8px; }
+  h2 { padding-left: 8px; }
   #about p, .work-title { font-size: 1.05rem; }
   .authors, .venue { font-size: 0.85rem; }
   .thumb { flex-basis: 72px; width: 72px; height: 72px; }
